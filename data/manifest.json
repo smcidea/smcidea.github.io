@@ -3,10 +3,10 @@
     "market": "https://www.sharesansar.com/market",
     "prices": "https://www.sharesansar.com/today-share-price"
   },
-  "updated_at_utc": "2026-12-08T21:59:08Z",
-  "latest_trading_date": "2026-12-08",
-  "history_rows": 2276,
-  "latest_symbol_count": 355,
+  "updated_at_utc": "2026-12-10T00:59:49Z",
+  "latest_trading_date": "2026-12-09",
+  "history_rows": 2277,
+  "latest_symbol_count": 361,
   "latest_index_count": 18,
   "format": "SMC Toolkit wide rows: Date, Index - Open, SYMBOL-Open, ..."
 }
